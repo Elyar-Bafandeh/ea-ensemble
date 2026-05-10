@@ -1,0 +1,11 @@
+sweep,value,k,val_auc,test_auc,fitness,selected
+pop_size,20.0,2,0.94239,0.94634,0.94039,"XGBoost, MLP"
+pop_size,50.0,2,0.94263,0.94667,0.94063,"LightGBM, MLP"
+pop_size,100.0,2,0.94263,0.94667,0.94063,"LightGBM, MLP"
+sigma,0.05,2,0.94263,0.94667,0.94063,"LightGBM, MLP"
+sigma,0.1,2,0.94263,0.94667,0.94063,"LightGBM, MLP"
+sigma,0.2,2,0.94263,0.94667,0.94063,"LightGBM, MLP"
+lambda,0.0,3,0.94345,0.94706,0.94345,"LightGBM, MLP, kNN"
+lambda,0.005,3,0.94345,0.94706,0.94195,"LightGBM, MLP, kNN"
+lambda,0.01,2,0.94263,0.94667,0.94063,"LightGBM, MLP"
+lambda,0.02,2,0.94263,0.94667,0.93863,"LightGBM, MLP"

@@ -1,0 +1,11 @@
+model,val_auc,selected,ea_weight
+LogReg,0.8453,False,0.0
+RandomForest,0.8954,False,0.0
+ExtraTrees,0.8578,False,0.0
+XGBoost,0.9171,False,0.0
+LightGBM,0.9172,True,0.3373
+SVM_RBF,0.8722,False,0.0
+MLP,0.938,True,0.6627
+kNN,0.9126,False,0.0
+GaussianNB,0.7842,False,0.0
+DecisionTree,0.8416,False,0.0

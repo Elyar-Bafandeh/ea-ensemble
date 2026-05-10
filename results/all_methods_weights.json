@@ -1,0 +1,268 @@
+{
+  "Best Single": {
+    "weights": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "selected": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false
+    ],
+    "model_names": [
+      "LogReg",
+      "RandomForest",
+      "ExtraTrees",
+      "XGBoost",
+      "LightGBM",
+      "SVM_RBF",
+      "MLP",
+      "kNN",
+      "GaussianNB",
+      "DecisionTree"
+    ]
+  },
+  "Simple Average": {
+    "weights": [
+      0.1,
+      0.1,
+      0.1,
+      0.1,
+      0.1,
+      0.1,
+      0.1,
+      0.1,
+      0.1,
+      0.1
+    ],
+    "selected": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "model_names": [
+      "LogReg",
+      "RandomForest",
+      "ExtraTrees",
+      "XGBoost",
+      "LightGBM",
+      "SVM_RBF",
+      "MLP",
+      "kNN",
+      "GaussianNB",
+      "DecisionTree"
+    ]
+  },
+  "Val-Weighted Avg": {
+    "weights": [
+      0.0913232952214215,
+      0.10455804851409928,
+      0.09462235781831702,
+      0.11029822230179756,
+      0.1103246054849034,
+      0.09843431422114504,
+      0.1158254063233856,
+      0.10912236451117188,
+      0.07516021116201752,
+      0.09033117444174124
+    ],
+    "selected": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "model_names": [
+      "LogReg",
+      "RandomForest",
+      "ExtraTrees",
+      "XGBoost",
+      "LightGBM",
+      "SVM_RBF",
+      "MLP",
+      "kNN",
+      "GaussianNB",
+      "DecisionTree"
+    ]
+  },
+  "Greedy Selection": {
+    "weights": [
+      0.0,
+      0.0,
+      0.0,
+      0.08,
+      0.2,
+      0.0,
+      0.58,
+      0.14,
+      0.0,
+      0.0
+    ],
+    "selected": [
+      false,
+      false,
+      false,
+      true,
+      true,
+      false,
+      true,
+      true,
+      false,
+      false
+    ],
+    "model_names": [
+      "LogReg",
+      "RandomForest",
+      "ExtraTrees",
+      "XGBoost",
+      "LightGBM",
+      "SVM_RBF",
+      "MLP",
+      "kNN",
+      "GaussianNB",
+      "DecisionTree"
+    ]
+  },
+  "Stacking (LR)": {
+    "weights": [
+      0.04814811549068219,
+      0.0780288529316078,
+      0.027286584050667903,
+      0.1437394076542109,
+      0.15292018521128142,
+      0.15422112547731315,
+      0.20462665397550037,
+      0.1261503384804786,
+      0.001247267181883406,
+      0.06363146954637436
+    ],
+    "selected": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "model_names": [
+      "LogReg",
+      "RandomForest",
+      "ExtraTrees",
+      "XGBoost",
+      "LightGBM",
+      "SVM_RBF",
+      "MLP",
+      "kNN",
+      "GaussianNB",
+      "DecisionTree"
+    ]
+  },
+  "Random Search": {
+    "weights": [
+      0.0,
+      0.0,
+      0.0,
+      0.2288979235039487,
+      0.0,
+      0.0,
+      0.7711020764960513,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "selected": [
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false
+    ],
+    "model_names": [
+      "LogReg",
+      "RandomForest",
+      "ExtraTrees",
+      "XGBoost",
+      "LightGBM",
+      "SVM_RBF",
+      "MLP",
+      "kNN",
+      "GaussianNB",
+      "DecisionTree"
+    ]
+  },
+  "EA (ours)": {
+    "weights": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.33730537889814793,
+      0.0,
+      0.6626946211018521,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "selected": [
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      true,
+      false,
+      false,
+      false
+    ],
+    "model_names": [
+      "LogReg",
+      "RandomForest",
+      "ExtraTrees",
+      "XGBoost",
+      "LightGBM",
+      "SVM_RBF",
+      "MLP",
+      "kNN",
+      "GaussianNB",
+      "DecisionTree"
+    ]
+  }
+}

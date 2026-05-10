@@ -1,0 +1,12 @@
+[
+  "LogReg",
+  "RandomForest",
+  "ExtraTrees",
+  "XGBoost",
+  "LightGBM",
+  "SVM_RBF",
+  "MLP",
+  "kNN",
+  "GaussianNB",
+  "DecisionTree"
+]

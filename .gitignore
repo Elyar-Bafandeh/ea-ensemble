@@ -1,0 +1,93 @@
+# =============================================================================
+# .gitignore — EA Ensemble Optimization project
+# =============================================================================
+
+# -----------------------------------------------------------------------------
+# Python
+# -----------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+.eggs/
+build/
+dist/
+.Python
+
+# -----------------------------------------------------------------------------
+# Virtual environments
+# -----------------------------------------------------------------------------
+venv/
+env/
+ENV/
+.venv/
+.env
+
+# -----------------------------------------------------------------------------
+# Project-specific generated artifacts
+# -----------------------------------------------------------------------------
+# Trained base models (large pickle files, regenerable from script 01)
+models/*.pkl
+
+# Cached prediction matrices (regenerable from script 01)
+predictions/*.npy
+
+# Processed dataset splits (regenerable from script 01)
+data/*.npz
+
+# Raw downloaded datasets (let users fetch them themselves)
+data/*.csv
+data/*.data
+data/*.gz
+data/covtype*
+
+# Sklearn data cache (if anyone runs from this dir)
+scikit_learn_data/
+
+# -----------------------------------------------------------------------------
+# Keep useful outputs in the repo
+# -----------------------------------------------------------------------------
+# We DO want to commit:
+#   - results/*.csv  (small text tables, useful to share)
+#   - figures/*.png  (small images, useful to share)
+#   - predictions/model_names.json (tiny, defines model order)
+# So no rules to ignore those.
+
+# -----------------------------------------------------------------------------
+# Paper build artifacts (the source .docx is committed; generated stuff isn't)
+# -----------------------------------------------------------------------------
+*.pdf
+paper_preview*.jpg
+~$*.docx
+
+# -----------------------------------------------------------------------------
+# Jupyter / IPython
+# -----------------------------------------------------------------------------
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# -----------------------------------------------------------------------------
+# IDE / editor
+# -----------------------------------------------------------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# -----------------------------------------------------------------------------
+# OS files
+# -----------------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# -----------------------------------------------------------------------------
+# Logs and temporary files
+# -----------------------------------------------------------------------------
+*.log
+*.tmp
+.cache/venv/
+data/
